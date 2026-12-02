@@ -8,3 +8,6 @@ First download this repository, then open the project folder and open index.html
 ## AI Use
 - Uses AI to explain concepts that are hard to understand or just for explanations. 
 - I looked up how to put more space around my button using display: inline-block that allows you to but elements side by side
+- I used Ai to help me build out a sticky header
+- I used Ai to understand how to make my images in the middle
+

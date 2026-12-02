@@ -188,3 +188,11 @@ img {
     margin: 1rem auto;
    /* I used Ai to understand how to make my images in the middle */
 }
+#hero {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--background-color);
+     /* I used Ai to help me build out a sticky header */
+
+}
