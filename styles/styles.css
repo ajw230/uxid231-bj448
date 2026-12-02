@@ -4,7 +4,7 @@
     --text-color: #242424;
     --primary-color: #374151;
     --secondary-color: #4B5563;
-    --extra-color: #e49745;
+    --extra-color: #8A4B08;
     --tertiary-color: #EDEAE4;
     --link-color: #374151;
     --hover-color: #476083;
@@ -26,7 +26,7 @@ body {
     background-color: var(--background-color);
     color: var(--text-color);
     font-size: var(--font-body);
-    line-height: 1.4;
+    line-height: 1.5;
     font-weight: 400;
     margin: 0rem;
     padding: 1rem;
@@ -45,10 +45,9 @@ h1 {
     color: var(--primary-color);
     font-size: var(--font-h1);
     font-weight: 700;
-    line-height: 1.0;
-    margin: 0.4rem;
+    line-height: 1.2;
+    margin: 0 0 1rem 0;
     
-
 }   
 
 h2 {
@@ -56,17 +55,18 @@ h2 {
     color: var(--secondary-color);
     font-size: var(--font-h2);
     font-weight: 400;
-    line-height: 1.0;
-    margin: 0.5rem;
+    line-height: 1.2;
+    margin: 0 0 0.75rem 0;
 
 }
+
 h3 {
     /* h3 selector for subheadings */
     color: var(--secondary-color);
     font-size: var(--font-h3);
-    font-weight: 200;
+    font-weight: 400;
     line-height: 1.4;
-    margin: 0.5rem;
+    margin: 0 0 0.5rem 0;
 
 }
 
@@ -74,17 +74,18 @@ h3 {
 /* combinator selectors */
 main {
     /* main content column */
+    width: 100%;
     max-width: 900px;
-    margin-inline: auto;
-    padding: 0.5rem 1rem;
-    margin: 0.5rem;
+    margin: 0 auto;
+    padding: 1rem;
 }
+
 main p {
     /* main p selector for paragraphs within the main content */
     color: var(--text-color);
     font-size: var(--font-body);
     max-width: 60ch;
-    margin: 1rem;
+    margin: 0 0 1rem 0;
 
    
 }
@@ -124,7 +125,7 @@ nav a:focus-visible {
     text-decoration: none;
     margin-top: 0.3rem;
     display: inline-block;
-    
+    /* Used AI to show me how to make space in my buttons and add decoration to them */
 }
 
 .button:hover {
@@ -152,21 +153,18 @@ footer p {
 .introduction {
  /* introduction section on home page */
  background-color: var(--tertiary-color);
- padding: 0.5rem;
- margin: 0.5rem;
- max-width: 60ch;
+ padding: 1rem;
+ margin: 1rem 0;
+ width: 100%;
  height: auto;
-
-
-
-    
+  
 }
 .about {
  /* about section on about page */
  background-color: var(--secondary-color);
- margin-inline: 1.5rem;
     padding: 1rem;
-    max-width: 30ch;
+    margin: 1rem 0;
+    width: 100%;
     height: auto;
 }
 
@@ -176,25 +174,17 @@ footer p {
     /* header with my name */
     color: var( --extra-color);
     font-size: var(--font-h2);
-    line-height: 1.0;
+    line-height: 1.2;
     font-weight: 400;
-    margin: 0.5rem;
-    padding: 0.4rem;
+    margin: 0 0 0.5rem 0;
+    padding: 0rem;
     
-}
-.visually-hidden {
-    /* visually hidden class for accessibility */
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    border: 0;
 }
 
 img {
     max-width: 100%;
     height: auto;
+    display: block;
+    margin: 1rem auto;
+   /* I used Ai to understand how to make my images in the middle */
 }
