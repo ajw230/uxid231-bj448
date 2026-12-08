@@ -10,4 +10,4 @@ First download this repository, then open the project folder and open index.html
 - I looked up how to put more space around my button using display: inline-block that allows you to but elements side by side
 - I used Ai to help me build out a sticky header
 - I used Ai to understand how to make my images in the middle
-
+- I used Ai to help me make less space in the header so that users have more screen real estate for content

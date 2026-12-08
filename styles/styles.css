@@ -95,6 +95,7 @@ nav a {
    color: var(--link-color);
     padding: 0.2rem;
     margin: 0.1rem;
+    font-size: var(--font-body);
     
 }
 
@@ -174,12 +175,23 @@ footer p {
     /* header with my name */
     color: var( --extra-color);
     font-size: var(--font-h2);
-    line-height: 1.2;
+    line-height: 1;
     font-weight: 400;
     margin: 0 0 0.5rem 0;
     padding: 0rem;
     
 }
+#hero h1,
+#hero p,
+#hero nav {
+    margin: 0;
+    padding: 0;
+}
+
+#hero {
+    padding: 5px;
+}
+/* I used Ai to help me make less space in the header so that users have more screen real estate for content */
 
 img {
     max-width: 100%;
